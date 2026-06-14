@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://ccgfcdy5torf"]
+
+[ext_resource type="Texture2D" uid="uid://dj2cqvyr15ynd" path="res://animations/arm-gun-silencer-walk/sprite0000.png" id="1_dxifv"]
+[ext_resource type="Script" uid="uid://dyk0s3e1jgrpy" path="res://Enemy_core.gd" id="1_pwjut"]
+[ext_resource type="Texture2D" uid="uid://bhi4crte2m4vw" path="res://animations/arm-gun-silencer-walk/sprite0001.png" id="2_pwjut"]
+[ext_resource type="Texture2D" uid="uid://bwxcddhni83y0" path="res://animations/arm-gun-silencer-walk/sprite0002.png" id="3_n0g06"]
+[ext_resource type="Texture2D" uid="uid://d2tkfo3nx8jfl" path="res://animations/arm-gun-silencer-walk/sprite0003.png" id="4_ar8e5"]
+[ext_resource type="Texture2D" uid="uid://ba0cd3bx7fs44" path="res://animations/arm-gun-silencer-walk/sprite0004.png" id="5_doop2"]
+[ext_resource type="Texture2D" uid="uid://b78c4c4oefu8m" path="res://animations/arm-gun-silencer-walk/sprite0005.png" id="6_5hcft"]
+[ext_resource type="Texture2D" uid="uid://b502s1m4fnpiy" path="res://animations/arm-gun-silencer-walk/sprite0006.png" id="7_nnovl"]
+[ext_resource type="Texture2D" uid="uid://cygqyiqvouq4q" path="res://animations/arm-gun-silencer-walk/sprite0007.png" id="8_jmwgi"]
+[ext_resource type="Texture2D" uid="uid://bxny8ok7njtxo" path="res://animations/arm-gun-silencer-walk/sprite0008.png" id="9_g2u8i"]
+[ext_resource type="Texture2D" uid="uid://dqreu26utj4g6" path="res://animations/arm-gun-silencer-walk/sprite0009.png" id="10_otto8"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8q82m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_epc7x"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dxifv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_pwjut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_n0g06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ar8e5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_doop2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_5hcft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nnovl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_jmwgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_g2u8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_otto8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 11.0
+}]
+
+[node name="Enemy_root" type="Node3D" unique_id=1265385541]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1215370157]
+script = ExtResource("1_pwjut")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=798900759]
+shape = SubResource("CapsuleShape3D_8q82m")
+
+[node name="Animate" type="AnimatedSprite3D" parent="CharacterBody3D" unique_id=881600084]
+pixel_size = 0.001
+sprite_frames = SubResource("SpriteFrames_epc7x")
+frame_progress = 0.929268

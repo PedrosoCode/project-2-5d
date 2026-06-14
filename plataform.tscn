@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bq3n5km8spp1u"]
+
+[ext_resource type="PackedScene" uid="uid://cxqovn4e22miy" path="res://player.tscn" id="1_pkbe5"]
+[ext_resource type="PackedScene" uid="uid://ccgfcdy5torf" path="res://enemy.tscn" id="2_5dl6g"]
+
+[node name="Node3D" type="Node3D" unique_id=174037791]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=700915635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4482422, -0.6045954, -1.0291443)
+size = Vector3(3.8671875, 1, 6.3724976)
+
+[node name="Player_root" parent="." unique_id=1132074955 instance=ExtResource("1_pkbe5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71130514, 0, 1.2752451)
+
+[node name="Enemy_root" parent="." unique_id=1265385541 instance=ExtResource("2_5dl6g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16109514, 0.33141148, -2.5426145)
