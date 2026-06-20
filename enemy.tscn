@@ -11,6 +11,22 @@
 [ext_resource type="Texture2D" uid="uid://cygqyiqvouq4q" path="res://animations/arm-gun-silencer-walk/sprite0007.png" id="8_jmwgi"]
 [ext_resource type="Texture2D" uid="uid://bxny8ok7njtxo" path="res://animations/arm-gun-silencer-walk/sprite0008.png" id="9_g2u8i"]
 [ext_resource type="Texture2D" uid="uid://dqreu26utj4g6" path="res://animations/arm-gun-silencer-walk/sprite0009.png" id="10_otto8"]
+[ext_resource type="Texture2D" uid="uid://3evhmh8vw57k" path="res://animations/arm-gun-silencer-walk-side/sprite0000.png" id="12_l1fjw"]
+[ext_resource type="Texture2D" uid="uid://ccbq8tm4wmpnx" path="res://animations/arm-gun-silencer-walk-side/sprite0001.png" id="13_b5wqg"]
+[ext_resource type="Texture2D" uid="uid://bnon4ww07ou40" path="res://animations/arm-gun-silencer-walk-side/sprite0002.png" id="14_hgro5"]
+[ext_resource type="Texture2D" uid="uid://cxnwe7vjnsf6c" path="res://animations/arm-gun-silencer-walk-side/sprite0003.png" id="15_18rq2"]
+[ext_resource type="Texture2D" uid="uid://276wxmvg1fcs" path="res://animations/arm-gun-silencer-walk-side/sprite0004.png" id="16_ccdwq"]
+[ext_resource type="Texture2D" uid="uid://bi1aii4oq0n47" path="res://animations/arm-gun-silencer-walk-side/sprite0005.png" id="17_0jgdh"]
+[ext_resource type="Texture2D" uid="uid://eu8w87njbtmi" path="res://animations/arm-gun-silencer-walk-side/sprite0006.png" id="18_6wg26"]
+[ext_resource type="Texture2D" uid="uid://cs8w8u6ncs2ht" path="res://animations/arm-gun-silencer-walk-side/sprite0007.png" id="19_qskgw"]
+[ext_resource type="Texture2D" uid="uid://bobdjfyvly521" path="res://animations/arm-gun-silencer-walk-side/sprite0008.png" id="20_g3onx"]
+[ext_resource type="Texture2D" uid="uid://dfwdy12unerhl" path="res://animations/arm-gun-silencer-walk-side/sprite0009.png" id="21_o707m"]
+[ext_resource type="Texture2D" uid="uid://dcsbklu36jydg" path="res://animations/arm-gun-silencer-walk-side/sprite0010.png" id="22_difxq"]
+[ext_resource type="Texture2D" uid="uid://m1tkx4s46sjs" path="res://animations/arm-gun-silencer-walk-side/sprite0011.png" id="23_5tv8x"]
+[ext_resource type="Texture2D" uid="uid://cj4drhj0kq6fj" path="res://animations/arm-gun-silencer-walk-side/sprite0012.png" id="24_jnl6c"]
+[ext_resource type="Texture2D" uid="uid://c0o8kk7bt7ki4" path="res://animations/arm-gun-silencer-walk-side/sprite0013.png" id="25_lv0vf"]
+[ext_resource type="Texture2D" uid="uid://cedpw5i05tqy0" path="res://animations/arm-gun-silencer-walk-side/sprite0014.png" id="26_6fu1e"]
+[ext_resource type="Texture2D" uid="uid://ml3w6ijdg4kl" path="res://animations/arm-gun-silencer-walk-side/sprite0015.png" id="27_p80fi"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8q82m"]
 
@@ -48,8 +64,61 @@ animations = [{
 "texture": ExtResource("10_otto8")
 }],
 "loop": true,
-"name": &"default",
+"name": &"front-walk",
 "speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_l1fjw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_b5wqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hgro5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_18rq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ccdwq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0jgdh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6wg26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_qskgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_g3onx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_o707m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_difxq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_5tv8x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_jnl6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_lv0vf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_6fu1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_p80fi")
+}],
+"loop": true,
+"name": &"side-walk",
+"speed": 13.0
 }]
 
 [node name="Enemy_root" type="Node3D" unique_id=1265385541]
@@ -63,4 +132,8 @@ shape = SubResource("CapsuleShape3D_8q82m")
 [node name="Animate" type="AnimatedSprite3D" parent="CharacterBody3D" unique_id=881600084]
 pixel_size = 0.001
 sprite_frames = SubResource("SpriteFrames_epc7x")
-frame_progress = 0.929268
+animation = &"side-walk"
+frame_progress = 0.81097853
+
+[node name="RayCast3D" type="RayCast3D" parent="CharacterBody3D" unique_id=42078816]
+target_position = Vector3(0, -1, 1)
