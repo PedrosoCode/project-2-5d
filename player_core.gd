@@ -6,6 +6,8 @@ extends CharacterBody3D
 @onready var head = $Head
 @onready var Animate = $AnimateHand
 
+
+
 func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	Animate.play("Idle")
@@ -27,6 +29,17 @@ func _physics_process(delta):
 	
 	if Input.is_action_just_pressed("shoot"):
 		Animate.play("Shoot")
+		var bullet = preload("res://Bullet.tscn").instantiate()
+
+		get_tree().current_scene.add_child(bullet)
+
+		bullet.global_position = $Muzzle_Marker3D.global_position
+		bullet.setup(
+			-$Head.global_transform.basis.z,
+			self,
+			20,
+			30.0
+		)
 
 	if Input.is_action_pressed("walk_back"):
 		direction.z -= 1

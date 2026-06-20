@@ -65,4 +65,7 @@ scale = Vector2(0.60009766, 0.46240234)
 sprite_frames = SubResource("SpriteFrames_606se")
 animation = &"Idle"
 
+[node name="Muzzle_Marker3D" type="Marker3D" parent="CharacterBody3D" unique_id=1487016307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56147, -0.43428612)
+
 [connection signal="animation_finished" from="CharacterBody3D/AnimateHand" to="CharacterBody3D" method="_on_animate_hand_animation_finished"]

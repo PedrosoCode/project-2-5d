@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cxqovn4e22miy" path="res://player.tscn" id="1_pkbe5"]
 [ext_resource type="PackedScene" uid="uid://ccgfcdy5torf" path="res://enemy.tscn" id="2_5dl6g"]
+[ext_resource type="PackedScene" uid="uid://tyt8axmuhbet" path="res://Bullet.tscn" id="3_r1aq5"]
 
 [node name="Node3D" type="Node3D" unique_id=174037791]
 
@@ -14,3 +15,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71130514, 0, 1.2752451)
 
 [node name="Enemy_root" parent="." unique_id=1265385541 instance=ExtResource("2_5dl6g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6057198, 0.43443298, -2.8051372)
+
+[node name="Bullet_root" parent="." unique_id=1861215767 instance=ExtResource("3_r1aq5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7286491, 0.50045097, -1)

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://tyt8axmuhbet"]
+
+[ext_resource type="Script" uid="uid://dkaktfdva1wph" path="res://bullet_core.gd" id="1_ayd6b"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_x3e43"]
+radius = 0.115389965
+
+[node name="Bullet_root" type="Node3D" unique_id=1861215767]
+script = ExtResource("1_ayd6b")
+
+[node name="Bullet_Area3D" type="Area3D" parent="." unique_id=1420105033]
+
+[node name="Bullet_CollisionShape3D" type="CollisionShape3D" parent="Bullet_Area3D" unique_id=1062336995]
+shape = SubResource("SphereShape3D_x3e43")
